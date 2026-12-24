@@ -1,1 +1,1 @@
-# azure-admin-labs.
+# azure-admin-labs
